@@ -1,0 +1,282 @@
+body {
+    background: #F5F5F5;
+    min-height: 600px;
+    min-width: 1200px;
+}
+
+nav ul {
+    background: #F5F5F5;
+    height: 50px;
+    margin: 0;
+    padding: 3px;
+    overflow: hidden;
+
+}
+
+nav li {
+    margin-left: -8px;
+    margin-right: 8px;
+    float: left;
+    list-style: none;
+}
+
+nav li a {
+    font-weight: 500;
+    font-size: 18px;
+    color: #000;
+    font-family: Viaoda Libre;
+    font-style: normal;
+    line-height: normal;
+    display: block;
+    text-align: center;
+    padding: 14px 20px 10px 30px;
+    text-decoration: none;
+}
+
+nav li hover, li a:hover {
+    color: #000;
+}
+
+.page_center {
+    width: 1190px;
+    height: 60px;
+    border: 1px solid #797878;
+    border-color: #797878 #F5F5F5 #797878 #F5F5F5;
+    border-collapse: collapse;
+    box-sizing: border-box;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.page_center p {
+    color: #000;
+    font-family: Bebas Neue;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding-top: 17px;
+}
+
+.block-list {
+	display: block;
+	list-style: none;
+	padding: 0px 35px 0 0px;
+	font-size: 0;
+	border-collapse: collapse;
+	margin-top: 0px;
+	margin-left: 240px;
+	position: relative;
+
+}
+
+.block-list .rectangle_one {
+	box-sizing: border-box;
+	display: inline-block;
+	margin: -1px -1px 0 0;
+	width: 372px;
+	height: 450px;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+}
+
+.block-list .rectangle_two {
+	box-sizing: border-box;
+	display: inline-block;
+	margin: -1px -1px 0 0;
+	width: 372px;
+	height: 150px;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+}
+
+.block-list .rectangle_three {
+	box-sizing: border-box;
+	display: inline-block;
+	margin: -1px -1px 0 0;
+	width: 372.5px;
+	height: 300.5px;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+	margin-top: -300.5px;
+	margin-left: 371px;
+}
+
+.block-list .rectangle_four {
+	box-sizing: border-box;
+	display: inline-block;
+	margin: -1px -1px 0 0;
+	width: 372.5px;
+	height: 340.5px;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+	margin-top: -450px;
+	margin-left: 371px;
+}
+
+.block-list .rectangle_five {
+	box-sizing: border-box;
+	display: inline-block;
+	margin: -1px -1px 0 0;
+	width: 372px;
+	height: 111px;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+	margin-top: -110.5px;
+	margin-left: 371px;
+}
+
+.login_page_button li {
+    list-style: none;
+}
+
+.login_page_button .button_one {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -420px;
+    margin-left: 160px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+.login_page_button .button_two {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -370px;
+    margin-left: 128px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+.login_page_button .button_three {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -320px;
+    margin-left: 123px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+.screen__content .login {
+	width: 320px;
+	padding: 0px;
+	margin-top: -457px;
+	margin-left: 395px;
+	position: absolute;
+}
+
+.login__field {
+	padding: 5px 0px;
+}
+
+.login__input {
+	border: 1px solid #797878;
+	font-family: Viaoda Libre;
+	font-size: 20px;
+	border-radius: 26px;
+	background: none;
+	padding: 3px;
+	padding-left: 24px;
+	font-weight: 400;
+	width: 100%;
+	transition: .2s;
+}
+
+.login__field input::placeholder {
+    color: #000;
+    font-family: Viaoda Libre;
+	font-size: 20px;
+	vertical-align: middle;
+
+}
+
+.login__input:active,
+.login__input:focus,
+.login__input:hover {
+	outline: none;
+	border-bottom-color: #797878;
+}
+
+.login__submit {
+	background: #F5F5F5;
+	font-family: Viaoda Libre;
+	font-size: 20px;
+	margin-top: 5px;
+	padding: 2px;
+	border-radius: 26px;
+	border: 1px solid #797878;
+	font-weight: 400;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+	width: 100%;
+	color: #000;
+	cursor: pointer;
+	transition: .2s;
+}
+
+.login__submit:active,
+.login__submit:focus,
+.login__submit:hover {
+	border-color: #797878;
+	outline: none;
+}
+
+.attention_login {
+    font-family: Viaoda Libre;
+	font-size: 20px;
+	color: #000;
+	position: absolute;
+	margin-left: 625px;
+	margin-top: -290px;
+}
+
+.errors {
+	width: 370px;
+	text-align:center;
+	margin-left: -13px;
+	color: #E21C03;
+}
+
+.attention_create {
+    font-family: Viaoda Libre;
+	font-size: 20px;
+	color: #000;
+	position: absolute;
+	margin-left: 620px;
+	margin-top: -100px;
+}
+
+.errors {
+	width: 370px;
+	margin-left: -13px;
+	color: #E21C03;
+	line-height: 80%;
+}
+
