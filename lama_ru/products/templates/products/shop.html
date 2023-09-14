@@ -1,0 +1,18 @@
+{% extends 'main/layout.html' %}
+{% load static %}
+
+{% block title %}shop{% endblock %}
+
+{% block content %}
+    <div class="page_center">
+        <p>ТОВАРЫ</p>
+    </div>
+    {% for product in products %}
+        <div class="container">
+            <a href="{% url 'plate_page' product.id %}">
+                <img class="plate_img_plate_page" src="{% static 'main/img/DIY-beard-oil-bottles.jpg' %}">
+                <p class="name_overlay">{{ product.name }}</p>
+            </a>
+        </div>
+    {% endfor %}
+{% endblock %}
