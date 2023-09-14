@@ -38,7 +38,7 @@ nav li hover, li a:hover {
 }
 
 .page_center {
-    width: 1190px;
+    width: 96%;
     height: 60px;
     border: 1px solid #797878;
     border-color: #797878 #F5F5F5 #797878 #F5F5F5;
@@ -53,7 +53,7 @@ nav li hover, li a:hover {
     font-family: Bebas Neue;
     font-size: 22px;
     font-style: normal;
-    font-weight: 400;
+    font-weight: 500;
     line-height: normal;
     padding-top: 17px;
 }
@@ -61,11 +61,9 @@ nav li hover, li a:hover {
 .block-list {
 	display: block;
 	list-style: none;
-	padding: 0px 35px 0 0px;
 	font-size: 0;
 	border-collapse: collapse;
-	margin-top: 0px;
-	margin-left: 240px;
+	margin: 0 auto;
 	position: relative;
 
 }
@@ -99,10 +97,8 @@ nav li hover, li a:hover {
 	width: 372.5px;
 	height: 300.5px;
 	border: 1px solid #797878;
-	vertical-align: top;
+	vertical-align: bottom;
 	border-collapse: collapse;
-	margin-top: -300.5px;
-	margin-left: 371px;
 }
 
 .block-list .rectangle_four {
@@ -114,8 +110,6 @@ nav li hover, li a:hover {
 	border: 1px solid #797878;
 	vertical-align: top;
 	border-collapse: collapse;
-	margin-top: -450px;
-	margin-left: 371px;
 }
 
 .block-list .rectangle_five {
@@ -127,8 +121,6 @@ nav li hover, li a:hover {
 	border: 1px solid #797878;
 	vertical-align: top;
 	border-collapse: collapse;
-	margin-top: -110.5px;
-	margin-left: 371px;
 }
 
 .login_page_button li {
@@ -224,7 +216,7 @@ nav li hover, li a:hover {
 }
 
 .login__submit {
-	background: #F5F5F5;
+	background: #ABE29C;
 	font-family: Viaoda Libre;
 	font-size: 20px;
 	margin-top: 5px;
@@ -250,7 +242,7 @@ nav li hover, li a:hover {
 
 .attention_login {
     font-family: Viaoda Libre;
-	font-size: 20px;
+	font-size: 19px;
 	color: #000;
 	position: absolute;
 	margin-left: 625px;
@@ -266,7 +258,7 @@ nav li hover, li a:hover {
 
 .attention_create {
     font-family: Viaoda Libre;
-	font-size: 20px;
+	font-size: 19px;
 	color: #000;
 	position: absolute;
 	margin-left: 620px;
@@ -279,4 +271,3 @@ nav li hover, li a:hover {
 	color: #E21C03;
 	line-height: 80%;
 }
-

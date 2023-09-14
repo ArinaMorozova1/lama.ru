@@ -2,7 +2,7 @@ from datetime import datetime
 
 from django.db import models
 
-from main.models import Bag
+from products.models import Bag
 from users.models import User
 
 

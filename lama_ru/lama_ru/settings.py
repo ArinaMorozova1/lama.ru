@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     'main',  # регистрация приложения
     'users',
     'orders',
+    'products',
     'debug_toolbar',
     'django.contrib.admin',
     'django.contrib.auth',

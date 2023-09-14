@@ -13,9 +13,9 @@
         <li class="rectangle_three"></li>
     </ul>
     <ul class="block-list login_page_button">
-        <li><a href="{% url 'login' %}"><button class="button_one">Войти</button></a></li>
-        <li><a href="{% url 'create_account' %}"><button class="button_two">Создать аккаунт</button></a></li>
-        <li><a><button class="button_three">Сбросить пароль</button></a></li>
+        <li><a href="{% url 'login' %}"><button class="button_one">войти</button></a></li>
+        <li><a href="{% url 'create_account' %}"><button class="button_two">создать аккаунт</button></a></li>
+        <li><a><button class="button_three">сбросить пароль</button></a></li>
     </ul>
     <div class="block-list screen__content">
         <form class="login" action="{% url 'login' %}" method="post">
@@ -27,7 +27,7 @@
                 {{ form.password }}
             </div>
             <button class="button login__submit">
-                <span class="button_text_create">Войти</span>
+                <span class="button_text_create">войти</span>
             </button>
         </form>
     </div>
@@ -39,7 +39,7 @@
                 {% endfor %}
             {% endfor %}
         {% else %}
-            <p>Войдите, чтобы проверить свои заказы</p>
+            <p>войдите, чтобы проверить свои заказы</p>
         {% endif %}
     </div>
 {% endblock %}

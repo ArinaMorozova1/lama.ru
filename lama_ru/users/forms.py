@@ -9,8 +9,8 @@ from .models import User
 
 
 class UsersLoginFrom(AuthenticationForm):
-    username = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Имя пользователя'}))
-    password = forms.CharField(widget=forms.PasswordInput(attrs={'class': 'login__input', 'placeholder': 'Пароль'}))
+    username = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'имя пользователя'}))
+    password = forms.CharField(widget=forms.PasswordInput(attrs={'class': 'login__input', 'placeholder': 'пароль'}))
 
     class Meta:
         model = User
@@ -18,15 +18,15 @@ class UsersLoginFrom(AuthenticationForm):
 
 
 class UserRegistrationForm(UserCreationForm):
-    first_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Имя'}))
-    last_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Фамилия'}))
-    username = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Имя пользователя'}))
-    email = forms.CharField(widget=forms.EmailInput(attrs={'class': 'login__input', 'placeholder': 'Почта'}))
-    password1 = forms.CharField(widget=forms.PasswordInput(attrs={'class': 'login__input', 'placeholder': 'Пароль'}))
+    first_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'имя'}))
+    last_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'фамилия'}))
+    username = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'имя пользователя'}))
+    email = forms.CharField(widget=forms.EmailInput(attrs={'class': 'login__input', 'placeholder': 'почта'}))
+    password1 = forms.CharField(widget=forms.PasswordInput(attrs={'class': 'login__input', 'placeholder': 'пароль'}))
     password2 = forms.CharField(widget=forms.PasswordInput(
         attrs={
             'class': 'login__input',
-            'placeholder': 'Подтвердите пароль'
+            'placeholder': 'подтвердите пароль'
         }
     ))
 
