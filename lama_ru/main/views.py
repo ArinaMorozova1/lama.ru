@@ -17,7 +17,3 @@ def basket(request):
 
 def wishlist(request):
     return HttpResponse("<h4>избранное</h4>")
-
-
-def loginout(request):
-    return HttpResponse("<h4>вход и регистрация</h4>")
