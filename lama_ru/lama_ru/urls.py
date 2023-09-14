@@ -13,6 +13,7 @@ urlpatterns = [
     path('admin/', admin.site.urls, name='admin'),
     path('', include('main.urls')),
     path('users/', include('users.urls')),
+    path('orders/', include('orders.urls')),
     path("", include(static_urlpatterns)),
 ]
 
