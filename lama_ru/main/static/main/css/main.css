@@ -59,127 +59,70 @@ nav li hover, li a:hover {
 }
 
 .block-list {
-	display: block;
+	display: grid;
 	list-style: none;
-	font-size: 0;
 	border-collapse: collapse;
 	margin: 0 auto;
 	position: relative;
+	justify-content: center;
+	grid-template-columns: 372px 372px;
+    grid-template-rows: 150px 300px;
 
 }
 
 .block-list .rectangle_one {
-	box-sizing: border-box;
-	display: inline-block;
 	margin: -1px -1px 0 0;
-	width: 372px;
-	height: 450px;
 	border: 1px solid #797878;
 	vertical-align: top;
 	border-collapse: collapse;
+	grid-row: span 2;
 }
 
 .block-list .rectangle_two {
-	box-sizing: border-box;
-	display: inline-block;
 	margin: -1px -1px 0 0;
-	width: 372px;
-	height: 150px;
 	border: 1px solid #797878;
-	vertical-align: top;
 	border-collapse: collapse;
 }
 
 .block-list .rectangle_three {
-	box-sizing: border-box;
-	display: inline-block;
-	margin: -1px -1px 0 0;
-	width: 372.5px;
-	height: 300.5px;
+    margin: -1px -1px 0 0;
 	border: 1px solid #797878;
-	vertical-align: bottom;
-	border-collapse: collapse;
-}
-
-.block-list .rectangle_four {
-	box-sizing: border-box;
-	display: inline-block;
-	margin: -1px -1px 0 0;
-	width: 372.5px;
-	height: 340.5px;
-	border: 1px solid #797878;
-	vertical-align: top;
-	border-collapse: collapse;
-}
-
-.block-list .rectangle_five {
-	box-sizing: border-box;
-	display: inline-block;
-	margin: -1px -1px 0 0;
-	width: 372px;
-	height: 111px;
-	border: 1px solid #797878;
-	vertical-align: top;
 	border-collapse: collapse;
 }
 
 .login_page_button li {
     list-style: none;
+
 }
 
-.login_page_button .button_one {
+.rectangle_one .login_page_button {
+    display: grid;
+}
+
+.rectangle_one .login_page_button .buttons {
     color: #000;
-    text-align: center;
     font-family: Viaoda Libre;
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    margin-top: -420px;
-    margin-left: 160px;
     border: none;
     text-decoration: none;
     background-color: #F5F5F5;
     position: absolute;
 }
 
-.login_page_button .button_two {
-    color: #000;
-    text-align: center;
-    font-family: Viaoda Libre;
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    margin-top: -370px;
-    margin-left: 128px;
-    border: none;
-    text-decoration: none;
-    background-color: #F5F5F5;
-    position: absolute;
-}
 
-.login_page_button .button_three {
-    color: #000;
-    text-align: center;
-    font-family: Viaoda Libre;
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    margin-top: -320px;
-    margin-left: 123px;
-    border: none;
-    text-decoration: none;
-    background-color: #F5F5F5;
-    position: absolute;
+
+.screen__content {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
 }
 
 .screen__content .login {
 	width: 320px;
 	padding: 0px;
-	margin-top: -457px;
-	margin-left: 395px;
 	position: absolute;
 }
 
@@ -240,19 +183,18 @@ nav li hover, li a:hover {
 	outline: none;
 }
 
-.attention_login {
+.rectangle_three .attention_login {
     font-family: Viaoda Libre;
 	font-size: 19px;
 	color: #000;
 	position: absolute;
-	margin-left: 625px;
-	margin-top: -290px;
 }
 
-.errors {
+.rectangle_three .attention_login .errors {
+    display: flex;
 	width: 370px;
 	text-align:center;
-	margin-left: -13px;
+	margin-left: 2px;
 	color: #E21C03;
 }
 
@@ -270,6 +212,37 @@ nav li hover, li a:hover {
 	margin-left: -13px;
 	color: #E21C03;
 	line-height: 80%;
+}
+
+.create_account_block-list {
+    display: grid;
+	list-style: none;
+	border-collapse: collapse;
+	margin: 0 auto;
+	position: relative;
+	justify-content: center;
+	grid-template-columns: 372px 372px;
+    grid-template-rows: 340px 111px;
+}
+
+.create_account_block-list .rectangle_one {
+    margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+	grid-row: span 2;
+}
+
+.create_account_block-list .rectangle_two {
+    margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	border-collapse: collapse;
+}
+
+.create_account_block-list .rectangle_three {
+    margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	border-collapse: collapse;
 }
 
 .container plate_img_plate_page {

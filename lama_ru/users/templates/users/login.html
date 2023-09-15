@@ -8,38 +8,41 @@
         <p>ВВЕДИТЕ ДАННЫЕ</p>
     </div>
     <ul class="block-list">
-        <li class="rectangle_one"></li>
-        <li class="rectangle_two"></li>
-        <li class="rectangle_three"></li>
-    </ul>
-    <ul class="block-list login_page_button">
-        <li><a href="{% url 'login' %}"><button class="button_one">войти</button></a></li>
-        <li><a href="{% url 'create_account' %}"><button class="button_two">создать аккаунт</button></a></li>
-        <li><a><button class="button_three">сбросить пароль</button></a></li>
-    </ul>
-    <div class="block-list screen__content">
-        <form class="login" action="{% url 'login' %}" method="post">
-            {% csrf_token %}
-            <div class="login__field">
-                {{ form.username }}
+        <li class="rectangle_one">
+            <ul class="login_page_button">
+                <li><a href="{% url 'login' %}"><button class="buttons">войти</button></a></li>
+                <li><a href="{% url 'create_account' %}"><button class="buttons">создать аккаунт</button></a></li>
+                <li><a><button class="buttons">сбросить пароль</button></a></li>
+            </ul>
+        </li>
+        <li class="rectangle_two">
+            <div class="screen__content">
+                <form class="login" action="{% url 'login' %}" method="post">
+                    {% csrf_token %}
+                    <div class="login__field">
+                        {{ form.username }}
+                    </div>
+                    <div class="login__field">
+                        {{ form.password }}
+                    </div>
+                    <button class="button login__submit">
+                        <span class="button_text_create">войти</span>
+                    </button>
+                </form>
             </div>
-            <div class="login__field">
-                {{ form.password }}
+        </li>
+        <li class="rectangle_three">
+            <div class="attention_login">
+                {% if form.non_field_errors %}
+                    {% for field, errors in form.errors.items %}
+                        {% for error in errors %}
+                            <p class="errors">{{ error }}</p>
+                        {% endfor %}
+                    {% endfor %}
+                {% else %}
+                    <p>войдите, чтобы проверить свои заказы</p>
+                {% endif %}
             </div>
-            <button class="button login__submit">
-                <span class="button_text_create">войти</span>
-            </button>
-        </form>
-    </div>
-    <div class="attention_login">
-        {% if form.non_field_errors %}
-            {% for field, errors in form.errors.items %}
-                {% for error in errors %}
-                    <p class="errors">{{ error }}</p>
-                {% endfor %}
-            {% endfor %}
-        {% else %}
-            <p>войдите, чтобы проверить свои заказы</p>
-        {% endif %}
-    </div>
+        </li>
+    </ul>
 {% endblock %}

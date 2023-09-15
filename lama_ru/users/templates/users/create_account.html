@@ -7,21 +7,15 @@
 <div class="page_center">
     <p>ВВЕДИТЕ ДАННЫЕ</p>
 </div>
-<ul class="block-list">
+<ul class="create_account_block-list">
     <li class="rectangle_one"></li>
-    <li class="rectangle_four"></li>
-    <li class="rectangle_five"></li>
+    <li class="rectangle_two"></li>
+    <li class="rectangle_three"></li>
 </ul>
 <ul class="block-list login_page_button">
-    <li><a href="{% url 'login' %}">
-        <button class="button_one">войти</button>
-    </a></li>
-    <li><a href="{% url 'create_account' %}">
-        <button class="button_two">создать аккаунт</button>
-    </a></li>
-    <li><a>
-        <button class="button_three">сбросить пароль</button>
-    </a></li>
+    <li><a href="{% url 'login' %}"><button class="button_one">войти</button></a></li>
+    <li><a href="{% url 'create_account' %}"><button class="button_two">создать аккаунт</button></a></li>
+    <li><a><button class="button_three">сбросить пароль</button></a></li>
 </ul>
 <div class="block-list screen__content">
     <form class="login" action="{% url 'create_account' %}" method="post">
