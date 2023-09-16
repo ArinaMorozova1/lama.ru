@@ -26,7 +26,7 @@ class ShippingView(TitleMixin, CreateView):
     template_name = 'orders/shipping.html'
     form_class = OrderForm
     success_url = reverse_lazy('payment_confirmation')
-    title = 'shipping'
+    title = 'доставка'
 
     def post(self, request, *args, **kwargs):
         super(ShippingView, self).post(request, *args, **kwargs)
@@ -54,13 +54,13 @@ class ShippingView(TitleMixin, CreateView):
 
 class PaymentConfirmationView(TitleMixin, TemplateView):
     template_name = 'orders/payment_confirmation.html'
-    title = 'payment confirmation'
+    title = 'подтверждение заказа'
 
 
 class OrdersProfileView(TitleMixin, ListView):
     model = Order
     template_name = 'orders/orders.html'
-    title = 'orders'
+    title = 'заказа'
 
     def get_context_data(self,  *, object_list=None, **kwargs):
         context = super(OrdersProfileView, self).get_context_data()
