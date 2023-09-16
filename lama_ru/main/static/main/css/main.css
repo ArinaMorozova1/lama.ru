@@ -65,7 +65,7 @@ nav li hover, li a:hover {
 	margin: 0 auto;
 	position: relative;
 	justify-content: center;
-	grid-template-columns: 372px 372px;
+	grid-template-columns: 372px 371px;
     grid-template-rows: 150px 300px;
 
 }
@@ -96,23 +96,51 @@ nav li hover, li a:hover {
 }
 
 .rectangle_one .login_page_button {
-    display: grid;
+    position: absolute;
+
 }
 
-.rectangle_one .login_page_button .buttons {
+.rectangle_one .login_page_button .button_one {
+    margin-top: 20px;
+    margin-left: 120px;
+    border: none;
     color: #000;
     font-family: Viaoda Libre;
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    border: none;
     text-decoration: none;
     background-color: #F5F5F5;
-    position: absolute;
-}
+ }
 
+.rectangle_one .login_page_button .button_two {
+    margin-top: 20px;
+    margin-left: 80px;
+    border: none;
+    color: #000;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+    background-color: #F5F5F5;
+ }
 
+.rectangle_one .login_page_button .button_three {
+    margin-top: 20px;
+    margin-left: 80px;
+    border: none;
+    color: #000;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+    background-color: #F5F5F5;
+ }
 
 .screen__content {
     display: flex;
@@ -159,7 +187,7 @@ nav li hover, li a:hover {
 }
 
 .login__submit {
-	background: #ABE29C;
+	background: #BED9FD;
 	font-family: Viaoda Libre;
 	font-size: 20px;
 	margin-top: 5px;
@@ -187,6 +215,8 @@ nav li hover, li a:hover {
     font-family: Viaoda Libre;
 	font-size: 19px;
 	color: #000;
+	margin-left: 10px;
+	margin-top: 10px;
 	position: absolute;
 }
 
@@ -198,22 +228,6 @@ nav li hover, li a:hover {
 	color: #E21C03;
 }
 
-.attention_create {
-    font-family: Viaoda Libre;
-	font-size: 19px;
-	color: #000;
-	position: absolute;
-	margin-left: 620px;
-	margin-top: -100px;
-}
-
-.errors {
-	width: 370px;
-	margin-left: -13px;
-	color: #E21C03;
-	line-height: 80%;
-}
-
 .create_account_block-list {
     display: grid;
 	list-style: none;
@@ -221,7 +235,7 @@ nav li hover, li a:hover {
 	margin: 0 auto;
 	position: relative;
 	justify-content: center;
-	grid-template-columns: 372px 372px;
+	grid-template-columns: 372px 371px;
     grid-template-rows: 340px 111px;
 }
 
@@ -244,6 +258,129 @@ nav li hover, li a:hover {
 	border: 1px solid #797878;
 	border-collapse: collapse;
 }
+
+.rectangle_three .attention_create {
+    font-family: Viaoda Libre;
+	font-size: 19px;
+	color: #000;
+	position: absolute;
+	margin-top: 10px;
+	margin-left: 10px;
+}
+
+.rectangle_three .attention_create .errors {
+	width: 370px;
+	margin-left: 2px;
+	color: #E21C03;
+	line-height: 80%;
+	display: flex;
+}
+
+.profile_block {
+    display: grid;
+	list-style: none;
+	border-collapse: collapse;
+	margin: 0 auto;
+	position: relative;
+	justify-content: center;
+	grid-template-columns: 372px 372px;
+    grid-template-rows: 450px;
+}
+
+#rectangle {
+    background: #F5F5F5;
+    border: 1px solid #797878;
+	position: relative;
+}
+
+.brief_profile {
+    width: 372px;
+    height: 450px;
+    flex-shrink: 0;
+    position: relative;
+    border: 1px solid #797878;
+}
+
+.profile_page_button li {
+    list-style: none;
+}
+
+.profile_page_button .button_one {
+    color: #000;
+    text-align: center;
+    font-family: Darker Grotesque;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -420px;
+    margin-left: 360px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+.profile_page_button .button_admin {
+    color: #000;
+    text-align: center;
+    font-family: Darker Grotesque;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -390px;
+    margin-left: 355px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+.profile_page_button .button_two {
+    color: #000;
+    text-align: center;
+    font-family: Darker Grotesque;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -390px;
+    margin-left: 353px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+.profile_page_button .button_three {
+    color: #000;
+    text-align: center;
+    font-family: Darker Grotesque;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -360px;
+    margin-left: 353px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+    position: absolute;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .container plate_img_plate_page {
     height: 150px;

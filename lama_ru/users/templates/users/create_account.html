@@ -4,54 +4,57 @@
 {% block title %}{{ title }}{% endblock %}
 
 {% block content %}
-<div class="page_center">
-    <p>ВВЕДИТЕ ДАННЫЕ</p>
-</div>
-<ul class="create_account_block-list">
-    <li class="rectangle_one"></li>
-    <li class="rectangle_two"></li>
-    <li class="rectangle_three"></li>
-</ul>
-<ul class="block-list login_page_button">
-    <li><a href="{% url 'login' %}"><button class="button_one">войти</button></a></li>
-    <li><a href="{% url 'create_account' %}"><button class="button_two">создать аккаунт</button></a></li>
-    <li><a><button class="button_three">сбросить пароль</button></a></li>
-</ul>
-<div class="block-list screen__content">
-    <form class="login" action="{% url 'create_account' %}" method="post">
-        {% csrf_token %}
-        <div class="login__field">
-            {{ form.first_name }}
-        </div>
-        <div class="login__field">
-            {{ form.last_name }}
-        </div>
-        <div class="login__field">
-            {{ form.email }}
-        </div>
-        <div class="login__field">
-            {{ form.username }}
-        </div>
-        <div class="login__field">
-            {{ form.password1 }}
-        </div>
-        <div class="login__field">
-            {{ form.password2 }}
-        </div>
-        <button class="button login__submit">
-            <span class="button_text_create">зарегестрироваться</span>
-        </button>
-    </form>
-</div>
-<div class="attention_create">
-    {% if form.errors %}
-    {% for field, errors in form.errors.items %}
-    {% for error in errors|slice:":2"|first %}
-    <p class="errors">{{ error }}</p>
-    {% endfor %}
-    {% endfor %}
-    {% else %}
-    <p>приятно познакомиться</p>
-    {% endif %}
-</div>
+    <div class="page_center">
+        <p>ВВЕДИТЕ ДАННЫЕ</p>
+    </div>
+    <ul class="create_account_block-list">
+        <li class="rectangle_one">
+            <ul class="login_page_button">
+                <li><a href="{% url 'login' %}"><button class="button_one">войти</button></a></li>
+                <li><a href="{% url 'create_account' %}"><button class="button_two">создать аккаунт</button></a></li>
+                <li><a><button class="button_three">сбросить пароль</button></a></li>
+            </ul>
+        </li>
+        <li class="rectangle_two">
+            <div class="block-list screen__content">
+                <form class="login" action="{% url 'create_account' %}" method="post">
+                    {% csrf_token %}
+                    <div class="login__field">
+                        {{ form.first_name }}
+                    </div>
+                    <div class="login__field">
+                        {{ form.last_name }}
+                    </div>
+                    <div class="login__field">
+                        {{ form.email }}
+                    </div>
+                    <div class="login__field">
+                        {{ form.username }}
+                    </div>
+                    <div class="login__field">
+                        {{ form.password1 }}
+                    </div>
+                    <div class="login__field">
+                        {{ form.password2 }}
+                    </div>
+                    <button class="button login__submit">
+                        <span class="button_text_create">зарегестрироваться</span>
+                    </button>
+                </form>
+            </div>
+        </li>
+        <li class="rectangle_three">
+            <div class="attention_create">
+                {% if form.errors %}
+                    {% for field, errors in form.errors.items %}
+                        {% for error in errors|slice:":2"|first %}
+                            <p class="errors">{{ error }}</p>
+                        {% endfor %}
+                    {% endfor %}
+                {% else %}
+                    <p>приятно познакомиться</p>
+                {% endif %}
+            </div>
+        </li>
+    </ul>
 {% endblock %}
