@@ -4,6 +4,7 @@ from django.urls import path, include, re_path
 from django.conf import settings
 from django.views.static import serve
 from django.conf.urls.static import static
+from django.conf.urls import url, include
 
 static_urlpatterns = [
     re_path(r"^static/(?P<path>.*)$", serve, {"document_root": settings.STATIC_ROOT}),
@@ -17,6 +18,8 @@ urlpatterns = [
     path('orders/', include('orders.urls')),
     path('search/', include('search.urls')),
     path("", include(static_urlpatterns)),
+    path("", include('search.urls')),
+    url(r'^search/', include('search.urls')), #
 ]
 
 if settings.DEBUG:
