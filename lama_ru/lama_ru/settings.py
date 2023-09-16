@@ -36,6 +36,7 @@ INSTALLED_APPS = [
     'orders',
     'products',
     'search',
+    'new_products',
     'debug_toolbar',
     'django.contrib.admin',
     'django.contrib.auth',
