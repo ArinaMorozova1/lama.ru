@@ -287,13 +287,15 @@ nav li hover, li a:hover {
     grid-template-rows: 450px;
 }
 
-#rectangle {
+.rectangle {
     background: #F5F5F5;
+    margin: -1px -1px 0 0;
     border: 1px solid #797878;
 	position: relative;
 }
 
 .brief_profile {
+    margin: -1px -1px 0 0;
     width: 372px;
     height: 450px;
     flex-shrink: 0;
@@ -305,69 +307,377 @@ nav li hover, li a:hover {
     list-style: none;
 }
 
+.rectangle_one .profile_page_button {
+    display: flex;
+	justify-content: center;
+    align-items: center;
+
+}
+
 .profile_page_button .button_one {
     color: #000;
     text-align: center;
-    font-family: Darker Grotesque;
+    font-family: Viaoda Libre;
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    margin-top: -420px;
-    margin-left: 360px;
+    margin-top: 20px;
+    margin-left: 120px;
     border: none;
     text-decoration: none;
     background-color: #F5F5F5;
-    position: absolute;
 }
 
 .profile_page_button .button_admin {
     color: #000;
     text-align: center;
-    font-family: Darker Grotesque;
+    font-family: Viaoda Libre;
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    margin-top: -390px;
-    margin-left: 355px;
+    margin-top: 20px;
+    margin-left: 120px;
     border: none;
     text-decoration: none;
     background-color: #F5F5F5;
-    position: absolute;
 }
 
 .profile_page_button .button_two {
     color: #000;
     text-align: center;
-    font-family: Darker Grotesque;
+    font-family: Viaoda Libre;
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    margin-top: -390px;
-    margin-left: 353px;
+    margin-top: 20px;
+    margin-left: 120px;
     border: none;
     text-decoration: none;
     background-color: #F5F5F5;
-    position: absolute;
 }
 
 .profile_page_button .button_three {
     color: #000;
     text-align: center;
-    font-family: Darker Grotesque;
+    font-family: Viaoda Libre;
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-    margin-top: -360px;
-    margin-left: 353px;
+    margin-top: 20px;
+    margin-left: 120px;
     border: none;
     text-decoration: none;
     background-color: #F5F5F5;
-    position: absolute;
 }
+
+.profile_page_button .button_four {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 20px;
+    margin-left: 120px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bag_block {
+	display: grid;
+	list-style: none;
+	border-collapse: collapse;
+	margin: 0 auto;
+	position: relative;
+	justify-content: center;
+	grid-template-columns: 372px 371px;
+    grid-template-rows: 340px 111px;
+
+}
+
+.bag_block .rectangle_one {
+	margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+	grid-row: span 2;
+}
+
+.bag_block .rectangle_two {
+	margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	border-collapse: collapse;
+}
+
+.bag_block .rectangle_three {
+    margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	border-collapse: collapse;
+}
+
+.bag_page_button li {
+    list-style: none;
+}
+
+
+
+.bag_page_button .button_one {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 20px;
+    margin-left: 120px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+}
+
+.bag_page_button .button_two {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 20px;
+    margin-left: 120px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+}
+
+.bag_block .next_shipping {
+    margin-top: 35px;
+	margin-left: 50px;
+}
+
+.bag_block .rectangle_three .next_shipping a {
+    text-decoration: none;
+
+}
+
+.next__bag {
+    background: #F5F5F5;
+	font-family: Viaoda Libre;
+	font-size: 20px;
+	padding: 2px;
+	border-radius: 26px;
+	border: 1px solid #797878;
+	font-weight: 400;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+	width: 28%;
+	color: #000;
+	cursor: pointer;
+	transition: .2s;
+	position: absolute;
+}
+
+.message_bag p {
+    font-family: Viaoda Libre;
+	font-size: 20px;
+	color: #000;
+	position: absolute;
+	margin-top: 20px;
+	margin-left: 20px;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+}
+
+.bag_page_product ul li{
+    padding:0;
+    margin:0;
+    list-style-type:none;
+    position: relative;
+}
+
+.bag_page_product .product {
+    display: inline-block;
+    vertical-align: middle;
+    width: 110px;
+    height: 104.958px;
+    margin:0px 0px;
+    margin-top: 0px;
+    margin-left: 0px;
+    list-style-type:none;
+    border: 1px solid #797878;
+}
+
+.bag_page_product p {
+    border: 1px solid #797878;
+    padding: 0;
+    margin:10px 0px;
+    width: 263px;
+    height: 105px;
+    vertical-align: middle;
+    list-style-type:none;
+    font-family: Darker Grotesque;
+	font-size: 20px;
+	color: #000;
+	margin-top: 10px;
+    margin-left: 10px;
+    text-align: center;
+}
+
+.bag_page_product li a, li i:hover {
+    color: #000;
+}
+
+.bag_page_product li a i {
+    position: absolute;
+    margin-left: 20px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.bag_page_product .minus {
+    margin-left: 30px;
+}
+
+.bag_block .bag_page_total {
+    font-family: Viaoda Libre;
+	font-size: 20px;
+	color: #000;
+	position: absolute;
+	margin-left: 10px;
+	margin-top: 30px;
+}
+
+.bag_block .bag_page_total_price {
+    font-family: Darker Grotesque;
+	font-size: 20px;
+	color: #000;
+	float:right;
+	position: absolute;
+	margin-left: 110px;
+	margin-top: 30px;
+}
+
+.shipping_block {
+	display: grid;
+	list-style: none;
+	border-collapse: collapse;
+	margin: 0 auto;
+	position: relative;
+	justify-content: center;
+	grid-template-columns: 372px 371px;
+    grid-template-rows: 350px 100px;
+
+}
+
+.shipping_block .rectangle_one {
+	margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	vertical-align: top;
+	border-collapse: collapse;
+	grid-row: span 2;
+}
+
+.shipping_block .rectangle_two {
+	margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	border-collapse: collapse;
+}
+
+.shipping_block .rectangle_three {
+    margin: -1px -1px 0 0;
+	border: 1px solid #797878;
+	border-collapse: collapse;
+}
+
+.shipping_page_button li {
+    list-style: none;
+}
+
+
+
+.shipping_page_button .button_one {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 20px;
+    margin-left: 120px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+}
+
+.shipping_page_button .button_two {
+    color: #000;
+    text-align: center;
+    font-family: Viaoda Libre;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 20px;
+    margin-left: 120px;
+    border: none;
+    text-decoration: none;
+    background-color: #F5F5F5;
+}
+
+.buy__bag {
+	background: #F5F5F5;
+	font-family: Viaoda Libre;
+	font-size: 20px;
+	margin-top: 45px;
+	padding: 2px;
+	border-radius: 26px;
+	border: 1px solid #797878;
+	font-weight: 400;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+	width: 100%;
+	color: #000;
+	cursor: pointer;
+	transition: .2s;
+}
+
+.buy__bag:active,
+.buy__bag:focus,
+.buy__bag:hover {
+	border-color: #797878;
+	outline: none;
+}
+
+
+
+
+
 
 
 
@@ -390,4 +700,20 @@ nav li hover, li a:hover {
 .plate_img_plate_page {
     height: 150px;
     width: 150px;
+}
+
+.verification {
+    width: 450px;
+    height: 230px;
+    color: #000;
+    margin: 0 auto;
+    font-family: Viaoda Libre;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    padding: 40px;
+    text-align: center;
+    border: 1px solid #797878;
+    top: calc(50% - 115px);
 }

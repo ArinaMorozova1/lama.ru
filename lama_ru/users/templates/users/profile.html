@@ -5,21 +5,21 @@
 
 {% block content %}
     <div class="page_center">
-        <p>HI {{ user.first_name }}</p>
+        <p>ПРИВЕТ {{ user.first_name }}</p>
     </div>
     <div class="profile_block">
-        <div id="rectangle">
+        <div class="rectangle">
             <ul class="profile_page_button">
-                <li><a href="{% url 'profile' %}"><button class="button_one">Аккаунт</button></a></li>
+                <li><a href="{% url 'profile' %}"><button class="button_one">аккаунт</button></a></li>
                 {% if user.is_superuser or user.is_staff %}
-                    <li><a href="{% url 'admin:index' %}"><button class="button_admin">Админ</button></a></li>
-                    <li><a href=""><button class="button_two">Продажи</button></a></li>
-                    <li><a href=><button style="margin-top:-360px" class="button_two">Заказы</button></a></li>
-                    <li><a href="{% url 'logout' %}"><button style="margin-top:-330px" class="button_three">Выйти</button></a></li>
+                    <li><a href="{% url 'admin:index' %}"><button class="button_admin">админ</button></a></li>
+                    <li><a href=""><button class="button_two">продажи</button></a></li>
+                    <li><a href=><button class="button_three">заказы</button></a></li>
+                    <li><a href="{% url 'logout' %}"><button class="button_four">выйти</button></a></li>
                 {% else %}
-                    <li><a href=""><button class="button_two">Продажи</button></a></li>
-                    <li><a href="{% url 'orders' %}"><button class="button_two">Заказы</button></a></li>
-                    <li><a href="{% url 'logout' %}"><button class="button_three">Выйти</button></a></li>
+                    <li><a href=""><button class="button_two">продажи</button></a></li>
+                    <li><a href="{% url 'orders' %}"><button class="button_three">заказы</button></a></li>
+                    <li><a href="{% url 'logout' %}"><button class="button_four">выйти</button></a></li>
                 {% endif %}
             </ul>
         </div>

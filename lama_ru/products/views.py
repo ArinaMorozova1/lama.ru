@@ -8,32 +8,37 @@ from common.views import TitleMixin
 from .models import Bag, Product
 
 
-class ProductsListView(TitleMixin, ListView):
+class CatalogListView(TitleMixin, ListView):
     model = Product
     template_name = 'products/shop.html'
-    title = 'shop'
+    title = 'магазин'
 
     def get_context_data(self, *, object_list=None, **kwargs):
-        context = super(ProductsListView, self).get_context_data()
+        context = super(CatalogListView, self).get_context_data()
         context['products'] = Product.objects.all()
         return context
 
 
-class PlateListView(ListView):
+class ProductListView(ListView):
     model = Product
-    template_name = 'products/plate_page.html'
+    template_name = 'products/product_page.html'
 
     def get_context_data(self, *, object_list=None, **kwargs):
-        context = super(PlateListView, self).get_context_data()
+        context = super(ProductListView, self).get_context_data()
         product_id = self.kwargs.get('product_id')
         context['title'] = Product.objects.filter(id=product_id).first().name.lower()
         context['product'] = Product.objects.get(id=product_id)
         return context
 
 
+class WishlistView(TitleMixin, TemplateView):
+    template_name = 'products/wishlist.html'
+    title = 'избранное'
+
+
 class BagView(TitleMixin, TemplateView):
     template_name = 'products/bag.html'
-    title = 'bag'
+    title = 'корзина'
 
 
 @login_required

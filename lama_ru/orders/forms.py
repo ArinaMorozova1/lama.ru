@@ -4,18 +4,18 @@ from .models import Order
 
 
 class OrderForm(forms.ModelForm):
-    first_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'First Name'}))
-    last_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Last Name'}))
-    country = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Country'}))
-    city = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'City'}))
+    first_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'имя'}))
+    last_name = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'фамилия'}))
+    country = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'страна'}))
+    city = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'город'}))
     postal_code = forms.CharField(widget=forms.NumberInput(
         attrs={
             'class': 'login__input',
-            'placeholder': 'Postal Code'
+            'placeholder': 'почтовый индекс'
         }
     ))
-    address = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'Address'}))
-    phone = forms.CharField(widget=forms.NumberInput(attrs={'class': 'login__input', 'placeholder': 'Phone'}))
+    address = forms.CharField(widget=forms.TextInput(attrs={'class': 'login__input', 'placeholder': 'адрес'}))
+    phone = forms.CharField(widget=forms.NumberInput(attrs={'class': 'login__input', 'placeholder': 'телефон'}))
 
     class Meta:
         model = Order
