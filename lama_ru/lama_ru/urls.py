@@ -8,6 +8,7 @@ from orders.views import stripe_webhook_view
 from django.conf.urls import include
 
 static_urlpatterns = [
+    re_path(r"^media/(?P<path>.*)$", serve, {"document_root": settings.MEDIA_ROOT}),
     re_path(r"^static/(?P<path>.*)$", serve, {"document_root": settings.STATIC_ROOT}),
 ]
 
@@ -18,10 +19,10 @@ urlpatterns = [
     path('users/', include('users.urls')),
     path('orders/', include('orders.urls')),
     path("", include(static_urlpatterns)),
-    path("", include('search.urls')),
-    path("webhook/stripe/", stripe_webhook_view, name= 'stripe_webhook'),
+    path("webhook/stripe/", stripe_webhook_view, name='stripe_webhook'),
     path('search/', include('search.urls')),
 ]
 
 if settings.DEBUG:
     urlpatterns.append(path("__debug__/", include("debug_toolbar.urls")))
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

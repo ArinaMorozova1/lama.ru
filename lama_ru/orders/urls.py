@@ -1,5 +1,5 @@
 from django.urls import path
-from orders.views import CanceledTemplateView, ShippingView, SuccessTemplateView
+
 from . import views
 
 urlpatterns = [

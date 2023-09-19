@@ -6,7 +6,7 @@ from .models import Bag, Product
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
     list_display = ('name', 'price', 'quantity')
-    fields = ('name', 'description', ('price', 'quantity'), ('image_main', 'image_addition'))
+    fields = ('name', 'description', ('price', 'quantity'), ('image_main', 'image_addition'), 'stripe_product_price_id')
     search_fields = ('name',)
     ordering = ('name',)
 

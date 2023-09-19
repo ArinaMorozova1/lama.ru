@@ -2,8 +2,9 @@ from django.db import models
 
 from users.models import User
 
+
 class NewProduct(models.Model):
-    new_name = models.CharField(max_length=50, unique=True)
+    name = models.CharField(max_length=50, unique=True)
     new_description = models.TextField()
     new_price = models.DecimalField(max_digits=6, decimal_places=2)
     new_quantity = models.PositiveBigIntegerField(default=0)

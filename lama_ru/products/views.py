@@ -2,6 +2,7 @@ from django.contrib.auth.decorators import login_required
 from django.shortcuts import HttpResponseRedirect
 from django.views.generic.base import TemplateView
 from django.views.generic.list import ListView
+from django.core.paginator import Paginator
 
 from common.views import TitleMixin
 
@@ -85,3 +86,11 @@ def bag_plus(request, bag_id):
         bag.save()
 
     return HttpResponseRedirect(request.META['HTTP_REFERER'])
+
+
+
+#def products(request, category_id=None, page=1):
+    #context = {
+        #'title': 'Store - Каталог',
+        #'categories': ProductCategory.objets.all(),
+        #'products': Product.objects.filter

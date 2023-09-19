@@ -12,10 +12,10 @@ class Order(models.Model):
     ON_WAY = 2
     DELIVERED = 3
     STATUSES = (
-        (CREATED, 'created'),
-        (PAID, 'paid'),
-        (ON_WAY, 'on way'),
-        (DELIVERED, 'delivered'),
+        (CREATED, 'создан'),
+        (PAID, 'оплачен'),
+        (ON_WAY, 'в пути'),
+        (DELIVERED, 'доставлен'),
     )
 
     first_name = models.CharField(max_length=64)
