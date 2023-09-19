@@ -21,6 +21,7 @@ urlpatterns = [
     path("", include(static_urlpatterns)),
     path("webhook/stripe/", stripe_webhook_view, name='stripe_webhook'),
     path('search/', include('search.urls')),
+    path('chat/', include('chat.urls')),
 ]
 
 if settings.DEBUG:
