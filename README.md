@@ -28,14 +28,14 @@ Lama.ru обеспечивает безопасность сделок благ�
 Инструкция по запуску сайта:
 
 До начала работы с сайтом давайте установим все необходимые библиотеки и коллекции, которые будут использоваться для работы сайта. Откройте терминал и проипшите в нем команды:
-`pip install stripe
-pip install django
-pip install psycopg2
-pip install django-dump-load-utf8
-pip install psycopg2-binary
-pip install ginger
-brew install python-tk
-python -m pip install django-debug-toolbar`
+`pip install stripe`
+`pip install django`
+`pip install psycopg2`
+`pip install django-dump-load-utf8`
+`pip install psycopg2-binary`
+`pip install ginger`
+`brew install python-tk`
+`python -m pip install django-debug-toolbar`
 
 Внмание! Если вдруг при дальнейших действий в инстуркции у вас возникает ошибка 'ModuleNotFoundError: No module named 'название библиотеки/коллекции'', пропишите комнаду pip install 'название библиотеки/коллекции'.
 
