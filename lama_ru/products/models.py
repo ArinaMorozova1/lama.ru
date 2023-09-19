@@ -16,6 +16,7 @@ class Product(models.Model):
     image_main = models.ImageField(upload_to='products_images', default='')
     image_addition = models.ImageField(upload_to='products_images', default='')
     stripe_product_price_id = models.CharField(max_length=128, null=True, blank=True)
+    VRimage = models.CharField(max_length=128, null=True, blank=True)
 
     class Meta:
         verbose_name = 'Product'
